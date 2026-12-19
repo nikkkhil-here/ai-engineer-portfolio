@@ -4,7 +4,7 @@ A personal portfolio for **Nikhil Nandakumar**, built around a simple idea: if A
 
 The result is an editorial, paper-and-ink “human model card” — spec sheet, capabilities table, evaluation runs, case studies, training data and a deploy terminal — spread across a small multi-page site. No dark-purple gradients, no glowing orbs, no fake metrics.
 
-**Live:** _add your Vercel URL here after the first deploy._
+**Live:** [ai-engineer-portfolio-ten-kohl.vercel.app](https://ai-engineer-portfolio-ten-kohl.vercel.app/)
 
 ## The concept
 
