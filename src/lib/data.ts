@@ -34,6 +34,12 @@ export const education: Education[] = [
   },
 ];
 
+export const overviewParagraphs = [
+  "I'm a Computer Science Engineering student at ITM (SLS) University in Vadodara, graduating in 2027. My strongest instinct is to learn by building the whole thing — the interface, the data, the deployment and the small details that make it usable.",
+  "So far that has meant a 14-page live website for an industrial utility consultancy, a Flutter task app built around focus, and an ongoing NLP experiment turning plain text into LinkedIn-style posts. Different stacks, same loop: scope it, build it, ship it, learn from it.",
+  "I'm now pointing that loop toward applied AI — learning how models are prepared, evaluated and wrapped into products people can actually use. I'm looking for an internship or entry-level role where I can do that with people who ship.",
+] as const;
+
 export const stats = [
   { value: "01", label: "Live client project" },
   { value: "14", label: "Pages shipped" },

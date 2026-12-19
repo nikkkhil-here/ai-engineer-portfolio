@@ -1,6 +1,7 @@
-import { education, site } from "@/lib/data";
+import { education, overviewParagraphs, site } from "@/lib/data";
 import { ArrowUpRight } from "./Icons";
 import Reveal from "./Reveal";
+import ScrubParagraphs from "./ScrubParagraphs";
 import SectionHead from "./SectionHead";
 
 export default function Overview() {
@@ -21,25 +22,10 @@ export default function Overview() {
 
         <div className="mt-10 grid gap-10 sm:mt-14 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-7">
-            <div className="max-w-2xl space-y-5 text-[15px] leading-[1.8] sm:text-base">
-              <p>
-                I&apos;m a Computer Science Engineering student at ITM (SLS) University in Vadodara,
-                graduating in 2027. My strongest instinct is to learn by building the whole thing —
-                the interface, the data, the deployment and the small details that make it usable.
-              </p>
-              <p>
-                So far that has meant a 14-page live website for an industrial utility consultancy,
-                a Flutter task app built around focus, and an ongoing NLP experiment turning plain
-                text into LinkedIn-style posts. Different stacks, same loop: scope it, build it,
-                ship it, learn from it.
-              </p>
-              <p>
-                I&apos;m now pointing that loop toward applied AI — learning how models are
-                prepared, evaluated and wrapped into products people can actually use. I&apos;m
-                looking for an internship or entry-level role where I can do that with people who
-                ship.
-              </p>
-            </div>
+            <ScrubParagraphs
+              paragraphs={overviewParagraphs}
+              className="max-w-2xl space-y-5 text-[17px] leading-[1.75] sm:text-lg"
+            />
 
             <blockquote className="mt-8 border-l-2 border-accent pl-5">
               <p className="font-serif text-xl italic leading-snug sm:text-2xl">

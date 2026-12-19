@@ -30,6 +30,9 @@ Every page ends with a "next page" link, so the site reads like a sequence: Mode
 
 ## Interaction
 
+- **Kinetic ticker bands** — the statement strip under the hero and the end of `/work` slide horizontally in proportion to how far you've scrolled (the `/work` band runs in reverse)
+- **Scroll-scrubbed overview** — the three intro paragraphs brighten word by word as you read down the page
+- **Sticky-stacking evaluations** — on desktop, the `/work` cards stack under the header in a staggered deck and peel away as you scroll past
 - Masked line reveals on the hero, page headers and section headings
 - Scroll-triggered fade/slide reveals with staggered delays
 - Rules that draw in, a spec sheet that decodes row by row, a subtle hero parallax
@@ -92,6 +95,8 @@ src/
     NextPage.tsx            next-page link band
     PageTransition.tsx      route fade wrapper
     RouteScroll.tsx         scroll reset / hash handling on navigation
+    ScrollTicker.tsx        scroll-linked kinetic text band
+    ScrubParagraphs.tsx     word-by-word scroll-scrubbed paragraphs
     StatusBadge.tsx  RunSummary.tsx  SectionHead.tsx
     Reveal.tsx  Parallax.tsx  Stats.tsx  ScrollProgress.tsx
     Footer.tsx  CopyEmail.tsx  Icons.tsx

@@ -82,7 +82,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
     >
       <body className="flex min-h-screen flex-col bg-paper font-sans text-ink antialiased">
         <noscript>
-          <style>{`[data-reveal],.line-inner,.rule-draw,.term-line,.hero-line,.hero-fade,.spec-row{opacity:1 !important;transform:none !important;animation:none !important;transition:none !important}`}</style>
+          <style>{`[data-reveal],.line-inner,.rule-draw,.term-line,.hero-line,.hero-fade,.spec-row,.scrub-word{opacity:1 !important;transform:none !important;animation:none !important;transition:none !important}`}</style>
         </noscript>
         <a
           href="#main"

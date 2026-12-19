@@ -3,6 +3,7 @@ import EvalCard from "@/components/EvalCard";
 import NextPage from "@/components/NextPage";
 import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
+import ScrollTicker from "@/components/ScrollTicker";
 import { projects, type EvalStatus } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -49,12 +50,19 @@ export default function WorkPage() {
             ))}
           </div>
 
-          <div className="mt-10 border-t border-ink sm:mt-14">
+          <div className="mt-10 sm:mt-14">
             {projects.map((project, index) => (
-              <Reveal key={project.id} delay={Math.min(index * 60, 120)}>
-                <EvalCard project={project} headingLevel="h2" />
-              </Reveal>
+              <div
+                key={project.id}
+                className="lg:sticky"
+                style={{ top: `${80 + index * 86}px`, zIndex: index + 1 }}
+              >
+                <div className="border-t border-ink bg-paper">
+                  <EvalCard project={project} headingLevel="h2" />
+                </div>
+              </div>
             ))}
+            <div aria-hidden="true" className="hidden lg:block lg:h-[36vh]" />
           </div>
 
           <Reveal delay={80}>
@@ -71,6 +79,21 @@ export default function WorkPage() {
           </Reveal>
         </div>
       </section>
+
+      <div className="h-14 sm:h-20" />
+
+      <ScrollTicker
+        items={[
+          "Apex Utility — live",
+          "Minimal Todo — built",
+          "Text-to-LinkedIn — in progress",
+          "Evidence attached",
+          "No fake metrics",
+        ]}
+        speed={0.55}
+        reverse
+        tone="paper"
+      />
 
       <div className="h-14 sm:h-20" />
 

@@ -163,7 +163,7 @@ export default function Hero() {
               className="hero-fade relative mx-auto max-w-xl lg:max-w-none"
               style={{ animationDelay: "260ms" }}
             >
-              <Parallax speed={0.055}>
+              <Parallax speed={0.085}>
                 <SpecSheet />
               </Parallax>
               <p
